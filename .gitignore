@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+
+# Outputs
+outputs/
+
+# Secrets and local credentials
+.env
+.env.*
+*.pem
+*.key
+*api_key*
+*API_KEY*
+.deepseek_api_key
+
+# Downloaded benchmark shards
+data/eval_core/easy/
+data/eval_core/hard/
+
+# Temporary files
+.tmp/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.omx/
